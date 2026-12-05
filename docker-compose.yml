@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    ports:
+      - "${WEB_PORT:-3000}:3000"
+    environment:
+      # URL de la API tal como la ve el navegador
+      API_URL: "http://${HOST_IP:-localhost}:${API_PORT:-3001}"
+    restart: unless-stopped

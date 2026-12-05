@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mis tareas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Mis tareas</h1>
+    <form id="form">
+      <input id="title" type="text" placeholder="Escribe una tarea" aria-label="Nueva tarea" required>
+      <button type="submit">Agregar tarea</button>
+    </form>
+    <p id="msg" role="status"></p>
+    <ul id="list"></ul>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
